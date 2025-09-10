@@ -1,10 +1,10 @@
-# Welcome to your Expo app 👋
+# Bienvenidos a Farmacia app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+## Para iniciar
 
-1. Install dependencies
+1. Instalar dependencias
 
    ```bash
    npm install
